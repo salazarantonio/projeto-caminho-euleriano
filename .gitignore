@@ -1,0 +1,6 @@
+/euler
+/euler.exe
+/testar
+/testar.exe
+*.o
+*.out
