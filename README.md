@@ -2,8 +2,7 @@
 
 Universidade Federal da Paraíba, Estrutura de Dados I, 2026.2  
 Professor Daniel Faustino Lacerda de Souza  
-Estudante Antônio Salazar  
-Matrícula **[preencher]**  
+Estudante Antônio Salazar   
 Algoritmo 10, Caminho Euleriano  
 Vídeo **[inserir link de acesso]**
 
