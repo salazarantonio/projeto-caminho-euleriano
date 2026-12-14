@@ -4,9 +4,9 @@
 
 - **Nome** Antônio Salazar
 - **Algoritmo** 10, Caminho Euleriano (Hierholzer)
-- **Vídeo** A preencher
+- **Vídeo** [https://youtu.be/wBReTY44dF4](https://youtu.be/wBReTY44dF4)
 
-Implementação em C99 do algoritmo de Hierholzer para construir caminhos e circuitos eulerianos em grafos não direcionados.
+Implementação em C do algoritmo de Hierholzer para construir caminhos e circuitos eulerianos em grafos não direcionados.
 
 ## Compilar
 
